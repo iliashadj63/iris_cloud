@@ -1,0 +1,11 @@
+# Fichiers de cache Python
+__pycache__/
+*.pyc
+
+# Modèles et données générés
+*.joblib
+
+# Environnements virtuels (au cas où)
+venv/
+.venv/
+env/

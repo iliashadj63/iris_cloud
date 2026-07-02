@@ -1,0 +1,11 @@
+steps:
+  - name: INSTALL
+    run: pip install -r requirements.txt
+  - name: TRAIN
+    run: python train.py
+  - name: EVALUATE
+    run: python evaluate.py
+  - name: VALIDATE
+    run: python validate.py
+  - name: DEPLOY
+    run: python deploy.py
